@@ -38,7 +38,7 @@ jobs:
         run: terraform init -input=false
 
       - name: Package Node.js application
-        working-directory: Application
+        working-directory: App
         run: zip -r ../Terraform/app.zip .
 
       - name: Terraform Validate
