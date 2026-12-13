@@ -1,7 +1,7 @@
 
 #Networking
 module "networking" {
-  source = "./modules/networking"
+  source = "./Modules/Networking"
 
   environment           = var.environment
   cidr_block            = var.cidr_block
@@ -13,7 +13,7 @@ module "networking" {
 
 #RDS SQL Server
 module "rds" {
-  source = "./modules/rds"
+  source = "./Modules/RDS"
 
   environment       = var.environment
   instance_class    = var.instance_class
@@ -27,7 +27,7 @@ module "rds" {
 
 #Lambda
 module "lambda" {
-  source = "./modules/lambda"
+  source = "./Modules/Lambda"
 
   environment = var.environment
   runtime     = var.runtime
@@ -46,7 +46,7 @@ module "lambda" {
 
 #API Gateway
 module "api_gateway" {
-  source = "./modules/API-Gateway"
+  source = "./Modules/API-Gateway"
 
   environment          = var.environment
   lambda_invoke_arn    = module.lambda.lambda_invoke_arn
