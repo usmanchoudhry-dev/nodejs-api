@@ -12,7 +12,7 @@ availability_zone_2   = "eu-west-2b"
 #RDS
 instance_class    = "db.t3.medium"
 allocated_storage = 20
-db_username       = "dbadmin"
+db_username       = "soltest"
 
 #Lambda
 runtime     = "nodejs22.x"

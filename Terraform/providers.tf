@@ -10,9 +10,15 @@ terraform {
 }
 
 provider "aws" {
-  region = var.region
+  region = "eu-west-2"
 }
 
 terraform {
-  backend "s3" {}
+  backend "s3" {
+    bucket       = "tftestusm"
+    key          = "nodejs-api/dev/terraform.tfstate"
+    region       = "eu-west-2"
+    encrypt      = true
+    use_lockfile = true
+  }
 }

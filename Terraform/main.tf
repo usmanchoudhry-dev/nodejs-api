@@ -46,7 +46,7 @@ module "lambda" {
 
 #API Gateway
 module "api_gateway" {
-  source = "./modules/api_gateway"
+  source = "./modules/API-Gateway"
 
   environment          = var.environment
   lambda_invoke_arn    = module.lambda.lambda_invoke_arn
