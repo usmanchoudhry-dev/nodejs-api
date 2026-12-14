@@ -13,3 +13,6 @@ Branch protection, PR needs approval
 GHA to AWS auth
 API hardening, throttling, auth. 
 Store secret in secret manager rather than GHA env var. 
+
+
+How to run: You can run via pipeline or run locally, if ran locally it will ask for the DB PWD, you can set it then, if ran via pipeline it will run without pwd prompt as its stores as a env var
