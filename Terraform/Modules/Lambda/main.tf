@@ -46,17 +46,10 @@ resource "aws_lambda_function" "main" {
   }
 
   depends_on = [
-    aws_iam_role_policy_attachment.lambda,
-    aws_cloudwatch_log_group.lambda
+    aws_iam_role_policy_attachment.lambda
   ]
 
   tags = {
     Name = "${var.environment}-webapi"
   }
-}
-
-#Creates CloudWatch log group
-resource "aws_cloudwatch_log_group" "lambda" {
-  name              = "/aws/lambda/${var.environment}-webapi"
-  retention_in_days = 30
 }
