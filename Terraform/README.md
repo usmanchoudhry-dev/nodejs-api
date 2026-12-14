@@ -17,4 +17,4 @@ Store secret in secret manager rather than GHA env var.
 
 How to run: You can run via pipeline or run locally, if ran locally it will ask for the DB PWD, you can set it then, if ran via pipeline it will run without pwd prompt as its stores as a env var
 
-Local: terraform plan --destroy -var-file="tfvars/dev.tfvars", if happy with plan then "terraform apply --destroy -var-file="tfvars/dev.tfvars"
+Local: terraform plan --destroy -var-file="tfvars/dev.tfvars", if happy with plan then "terraform apply --destroy -var-file="tfvars/dev.tfvars" make sure you run TF init first
