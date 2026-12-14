@@ -12,3 +12,4 @@ RDS scaling, more readers over diff AZs
 Branch protection, PR needs approval
 GHA to AWS auth
 API hardening, throttling, auth. 
+Store secret in secret manager rather than GHA env var. 
